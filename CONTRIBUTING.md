@@ -33,7 +33,7 @@ Thank you for your interest in contributing! 🎉
 
 ```bash
 # Clone the repository
-git clone https://github.com/KikuAI-Lab/github-star-remover.git
+git clone https://github.com/kiku-jw/github-star-remover.git
 cd github-star-remover
 
 # Make script executable
@@ -63,4 +63,3 @@ Before submitting:
 ## License
 
 By contributing, you agree that your contributions will be licensed under the MIT License.
-

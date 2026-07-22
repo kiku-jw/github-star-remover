@@ -64,7 +64,7 @@ Follow the prompts to authenticate your GitHub account.
 
 ```bash
 # Download the script
-curl -O https://raw.githubusercontent.com/KikuAI-Lab/github-star-remover/main/remove-stars.sh
+curl -O https://raw.githubusercontent.com/kiku-jw/github-star-remover/main/remove-stars.sh
 
 # Make it executable
 chmod +x remove-stars.sh
@@ -76,7 +76,7 @@ chmod +x remove-stars.sh
 Or clone the repository:
 
 ```bash
-git clone https://github.com/KikuAI-Lab/github-star-remover.git
+git clone https://github.com/kiku-jw/github-star-remover.git
 cd github-star-remover
 chmod +x remove-stars.sh
 ./remove-stars.sh
