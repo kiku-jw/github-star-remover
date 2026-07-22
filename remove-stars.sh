@@ -67,7 +67,8 @@ count_starred_repos() {
     local page=1
     
     while true; do
-        local count=$(gh api -X GET "user/starred?per_page=$PER_PAGE&page=$page" --jq 'length' 2>/dev/null || echo "0")
+        local count
+        count=$(gh api -X GET "user/starred?per_page=$PER_PAGE&page=$page" --jq 'length' 2>/dev/null || echo "0")
         
         if [ "$count" -eq 0 ]; then
             break
@@ -182,4 +183,3 @@ main() {
 
 # Run main function
 main
-
