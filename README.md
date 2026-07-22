@@ -198,7 +198,6 @@ Contributions welcome! Please feel free to submit a Pull Request.
 ## 📚 Related Tools
 
 - [GitHub CLI](https://cli.github.com/) — Official GitHub command-line tool
-- [gh-star-export](https://github.com/justin/gh-star-export) — Export your stars
 - [GitHub Star History](https://star-history.com/) — Visualize star history
 
 ## 💡 FAQ
@@ -227,4 +226,3 @@ If you found this tool useful, consider starring the repository!
 **Made with ❤️ by [KikuAI Lab](https://github.com/KikuAI-Lab)**
 
 For issues, questions, or contributions, please open an issue on GitHub.
-
